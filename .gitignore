@@ -1,0 +1,27 @@
+# Unreal Engine generated / build output
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Script/
+
+# Visual Studio / Rider / editor
+.vs/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Compiled / packaged
+*.exe
+*.dll
+*.pdb
+
+# OS
+Desktop.ini
+Thumbs.db
+.DS_Store
